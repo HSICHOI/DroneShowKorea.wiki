@@ -4,7 +4,16 @@
 
 ### *Electric Aviation's Current Challenges and Forthcoming  Success
 [Mark Moore, CEO, Whisper Aero](https://www.linkedin.com/in/mark-moore-99582787)
+# 1Day / Plenary Session
 
+##  Keynote Address/ 드론과 미래모빌리티 산업의 과제 
+
+### *Electric Aviation's Current Challenges and Forthcoming  Success
+[Mark Moore, CEO, Whisper Aero](https://www.linkedin.com/in/mark-moore-99582787)
+
+
+
+### *Safety and Stability of Drones and UAVs Using AI and Mach
 
 
 ### *Safety and Stability of Drones and UAVs Using AI and Machine Learning
